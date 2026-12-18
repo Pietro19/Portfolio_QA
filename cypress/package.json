@@ -13,7 +13,7 @@
     "test:saucedemo": "cypress run --spec 'cypress/e2e/sauce_demo/**'"
   },
   "devDependencies": {
-    "cypress": "^15.2.0",
+    "cypress": "^16.6.0",
     "cypress-mochawesome-reporter": "^4.0.2",
     "cypress-real-events": "^1.15.0"
   }
